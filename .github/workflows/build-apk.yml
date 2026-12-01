@@ -55,7 +55,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release create apk-latest remember.apk \
-            --title "ريمبر — نسخة الأندرويد" \
-            --notes "آخر نسخة من تطبيق ريمبر للأندرويد. نزّل ملف remember.apk وثبّته." \
+            --title "Remember — نسخة الأندرويد" \
+            --notes "آخر نسخة من تطبيق Remember للأندرويد. نزّل ملف remember.apk وثبّته." \
             --latest || \
           gh release upload apk-latest remember.apk --clobber
